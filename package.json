@@ -1,0 +1,17 @@
+{
+  "name": "azure-hello-world",
+  "version": "1.0.0",
+  "description": "Azure Functions Hello World - Node.js",
+  "main": "src/functions/helloWorld.js",
+  "scripts": {
+    "start": "func start",
+    "test": "echo \"No tests defined\" && exit 0",
+    "build": "echo \"No build step required\""
+  },
+  "dependencies": {
+    "@azure/functions": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
